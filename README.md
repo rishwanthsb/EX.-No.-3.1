@@ -42,8 +42,11 @@ Step 2: Construct the Front View
 8. Draw the vertical boundary lines to finish the main body. 
 9. Insert a centre line passing through the circular hole. 
 10. Indicate the internal edges using hidden lines.
+    
 
     <img width="242" height="415" alt="image" src="https://github.com/user-attachments/assets/e05e4592-c934-4391-9d39-b86f0df538fc" />
+
+    
 
 Step 3: Construct the Top View 
 1. Draw the Top View above the Front View. 
@@ -55,7 +58,9 @@ Step 3: Construct the Top View
 7. Indicate the horizontal measurements as specified in the given drawing. 
 8. Create the extended rectangular section on the right-hand side. 
 9. Show the hidden edges with dashed lines. 
-10. Include the required centre lines to mark the locations of the holes. 
+10. Include the required centre lines to mark the locations of the holes.
+
+    
 Step 4: Construct the Right Side View 
 1. Position the Right Side View on the right-hand side of the Front View. 
 2. Extend the required horizontal projection lines from the Front View. 
@@ -67,7 +72,9 @@ Step 4: Construct the Right Side View
    <img width="632" height="465" alt="image" src="https://github.com/user-attachments/assets/4f209b0a-2afb-4267-b0b2-4b4fc7bee9fb" />
 
 7. Indicate the internal edges using hidden dashed lines. 
-8. Finish the Right Side View by following the dimensions provided in the drawing. 
+8. Finish the Right Side View by following the dimensions provided in the drawing.
+
+   
 Step 5: Finalize the Drawing 
 1. Verify that all three orthographic views are properly aligned. 
 2. Make the visible outlines  
